@@ -80,7 +80,7 @@ logging.getLogger("httpx").setLevel(logging.WARNING)
 log = logging.getLogger("idbot")
 
 NO_PREVIEW = LinkPreviewOptions(is_disabled=True)
-BAN_FAREWELL = "Niga now get lost. Bahan ke lode, ma chuda."
+BAN_FAREWELL = "Niga now get lost."
 INVISIBLE_CANDIDATES = ("\u2063", "\u2060", "\u2063\u2060", "\ufeff", "·")
 
 KB_MSG = {}
