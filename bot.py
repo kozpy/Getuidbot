@@ -489,7 +489,7 @@ def picker_kb():
                      chat_is_channel=False, chat_is_forum=True)),
         ],
         [
-            rbtn("▣ Private Channel", "primary",
+            rbtn("#Private Channel", "primary",
                  request_chat=KeyboardButtonRequestChat(
                      request_id=7, request_title=True, request_username=True,
                      chat_is_channel=True, chat_has_username=False)),
